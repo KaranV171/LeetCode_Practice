@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/KaranV171/LeetCode_Practice/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/KaranV171/LeetCode_Practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KaranV171/LeetCode_Practice/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/KaranV171/LeetCode_Practice/tree/master/0089-gray-code) |
 | [0223-rectangle-area](https://github.com/KaranV171/LeetCode_Practice/tree/master/0223-rectangle-area) |
 | [0326-power-of-three](https://github.com/KaranV171/LeetCode_Practice/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KaranV171/LeetCode_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/KaranV171/LeetCode_Practice/tree/master/0089-gray-code) |
 | [0287-find-the-duplicate-number](https://github.com/KaranV171/LeetCode_Practice/tree/master/0287-find-the-duplicate-number) |
 | [1386-cinema-seat-allocation](https://github.com/KaranV171/LeetCode_Practice/tree/master/1386-cinema-seat-allocation) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/KaranV171/LeetCode_Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KaranV171/LeetCode_Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/KaranV171/LeetCode_Practice/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/KaranV171/LeetCode_Practice/tree/master/0039-combination-sum) |
+| [0089-gray-code](https://github.com/KaranV171/LeetCode_Practice/tree/master/0089-gray-code) |
 ## Geometry
 |  |
 | ------- |
