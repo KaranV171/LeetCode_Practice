@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/KaranV171/LeetCode_Practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KaranV171/LeetCode_Practice/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/KaranV171/LeetCode_Practice/tree/master/0089-gray-code) |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/KaranV171/LeetCode_Practice/tree/master/0223-rectangle-area) |
 | [0326-power-of-three](https://github.com/KaranV171/LeetCode_Practice/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KaranV171/LeetCode_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KaranV171/LeetCode_Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/KaranV171/LeetCode_Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/KaranV171/LeetCode_Practice/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/KaranV171/LeetCode_Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/KaranV171/LeetCode_Practice/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/KaranV171/LeetCode_Practice/tree/master/0287-find-the-duplicate-number) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KaranV171/LeetCode_Practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KaranV171/LeetCode_Practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KaranV171/LeetCode_Practice/tree/master/3483-unique-3-digit-even-numbers) |
@@ -441,4 +444,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/KaranV171/LeetCode_Practice/tree/master/0785-is-graph-bipartite) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/KaranV171/LeetCode_Practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
