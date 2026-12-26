@@ -14,21 +14,24 @@
  * }
  */
 class Solution {
-    int inx = 0;
-    int ksmall=0;
+    int count = 0;
+    int ans = -1;
     public int kthSmallest(TreeNode root, int k) {
-         hepler(root,k);
-         return ksmall;
+        if(root==null) return 0;
+        inorder(root,k);
+        return ans;
     }
-    private void hepler(TreeNode root,int k){
-        if(root== null) return;
-        hepler(root.left,k);
-        inx++;
-        if(inx==k){
-            ksmall = root.val;
-            
+
+    public void inorder(TreeNode root,int k){
+        if(root==null || count>k){
+            return;
         }
-        hepler(root.right,k);
+        inorder(root.left,k);
+        count++;
+        if(count==k){
+            ans = root.val;
+            return;
+        }
+        inorder(root.right,k);
     }
-    
 }
